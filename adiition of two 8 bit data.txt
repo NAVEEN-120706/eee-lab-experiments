@@ -1,0 +1,9 @@
+	   MVI C,00
+	   MVI A,B4
+	   MVI B,CF
+	   ADD B
+	   STA 2000
+	   MVI A,00
+	   ADC A
+	   STA 2001
+	   HLT
